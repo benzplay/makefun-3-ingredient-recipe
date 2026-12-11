@@ -11,6 +11,8 @@ the wedges like a steak, miso butter bastes them glossy, and the
 rest keeps them silky. Cheap cabbage, fine-dining result.
 Revision after the gate test: measured 156 of 160 characters
 locally, entry.txt matched exactly, so the line ships as written.
+Second revision: no lemon, no flaky salt — tempting, but either
+one would quietly become a fourth ingredient in the pan.
 """
 
 import os
